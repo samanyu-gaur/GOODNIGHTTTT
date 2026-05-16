@@ -36,7 +36,7 @@ int main() {
         outFile << s << endl;
     }
 
-    string personal = "\nNAME: RIDDHIMA/OKIE DOKIE\nYou will do amazing in your exams, trust, you are SMORT AF!!!! SOJAO!";
+    string personal = "\nRIDDHIMA\nYou will do amazing in your exams, trust, you are SMORT AF!!!! SOJAO!";
     
     cout << personal << endl;
     outFile << personal << endl;
